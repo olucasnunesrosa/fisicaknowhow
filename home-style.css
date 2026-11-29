@@ -1,4 +1,3 @@
-
 /* =========================================
    1. CONFIGURAÇÕES GERAIS
 ========================================= */
@@ -64,11 +63,15 @@ a:focus-visible {
     font-weight: 700;
     text-decoration: none;
     border-radius: 7px;
-    transform: translateY(-200%);
+    max-width: calc(100% - 24px);
+    overflow-wrap: break-word;
+    transform: translateY(calc(-100% - 24px));
 }
 
 .link-acessibilidade:focus {
     transform: translateY(0);
+    outline: 2px solid var(--branco);
+    outline-offset: 3px;
 }
 
 
@@ -371,6 +374,7 @@ a:focus-visible {
     width: 26px;
     height: 26px;
 }
+
 .cartao h3 {
     font-size: 1.25em;
     margin: 0 0 15px;
@@ -428,6 +432,7 @@ a:focus-visible {
     height: 44px;
     border-radius: 6px;
 }
+
 .redes-sociais img {
     display: block;
     width: 25px;
@@ -463,19 +468,19 @@ a:focus-visible {
 
 @media screen and (max-width: 850px) {
 
-.sobre-conteudo p {
-    text-align: left;
-}
-   
+    .sobre-conteudo p {
+        text-align: left;
+    }
+
     .cabecalho-conteudo {
         flex-direction: column;
         gap: 20px;
     }
 
-   .marca {
-    align-items: center;
-    text-align: center;
-}
+    .marca {
+        align-items: center;
+        text-align: center;
+    }
 
     .menu ul {
         flex-wrap: wrap;
