@@ -188,12 +188,6 @@ a:focus-visible {
     font-weight: 700;
 }
 
-.experiencia-professor {
-    color: var(--cinza-escuro);
-    font-size: 0.85rem;
-    font-weight: 400;
-}
-
 .apresentacao-imagem img {
     display: block;
     width: 100%;
