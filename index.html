@@ -20,7 +20,10 @@
 
 <body>
 
-    <!-- CABEÇALHO E MENU -->
+    <!-- =====================================
+         CABEÇALHO E MENU
+    ====================================== -->
+
     <header class="cabecalho">
         <div class="container cabecalho-conteudo">
 
@@ -29,11 +32,25 @@
                 <span>KNOW HOW</span>
             </a>
 
-            <nav class="menu">
+            <nav class="menu" aria-label="Menu principal">
                 <ul>
-                    <li><a href="index.html" class="ativo">Home</a></li>
-                    <li><a href="resolucoesdeprovas.html">Resoluções de Provas</a></li>
-                    <li><a href="producoesbibliograficas.html">Produções Bibliográficas</a></li>
+                    <li>
+                        <a href="index.html" class="ativo" aria-current="page">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="resolucoesdeprovas.html">
+                            Resoluções de Provas
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="producoesbibliograficas.html">
+                            Produções Bibliográficas
+                        </a>
+                    </li>
                 </ul>
             </nav>
 
@@ -43,13 +60,18 @@
 
     <main>
 
-        <!-- APRESENTAÇÃO PRINCIPAL -->
+        <!-- =====================================
+             APRESENTAÇÃO PRINCIPAL
+        ====================================== -->
+
         <section class="apresentacao">
             <div class="container apresentacao-conteudo">
 
                 <div class="apresentacao-texto">
 
-                    <span class="etiqueta">FÍSICA • ACOMPANHAMENTO ESCOLAR • ENEM • UERJ • CN • EAM • EEAr</span>
+                    <span class="etiqueta">
+                        FÍSICA • ACOMPANHAMENTO ESCOLAR • ENEM • UERJ • CN • EAM • EEAr
+                    </span>
 
                     <h1>
                         Entenda Física.<br>
@@ -58,21 +80,22 @@
                     </h1>
 
                     <p>
-                        Aprenda Física de forma clara, objetiva e aplicada à resolução de problemas.
+                        Aprenda Física de forma clara, objetiva e aplicada
+                        à resolução de problemas.
                     </p>
 
                     <div class="botoes-apresentacao">
 
                         <a href="#conteudos" class="botao">
-                        Explore os conteúdos
-                        <span>→</span>
-                    </a>
+                            Explore os conteúdos
+                            <span aria-hidden="true">→</span>
+                        </a>
 
                         <a href="#sobre" class="botao-secundario">
                             Conheça minha trajetória
-                    </a>
+                        </a>
 
-</div>
+                    </div>
 
                 </div>
 
@@ -87,9 +110,11 @@
         </section>
 
 
-        <!-- SOBRE MIM -->
-        <section class="sobre" id="sobre">
+        <!-- =====================================
+             SOBRE MIM
+        ====================================== -->
 
+        <section class="sobre" id="sobre">
             <div class="container">
 
                 <div class="titulo-secao">
@@ -102,11 +127,13 @@
 
                     <p>
                         Minha formação inclui ensino médio técnico em Eletromecânica
-                        pela Fundação de Apoio à Escola Técnica (FAETEC) - Visconde de Mauá.
-                        Sou licenciado em Física pelo Instituto Federal de Educação, Ciência e 
-                        Tecnologia do Rio de Janeiro (IFRJ) - Campus Nilópolis, com experiência 
-                        acadêmica internacional na Universidade de Valência (UV), Espanha, onde cursei 
-                        o último semestre da graduação em formato sanduíche.
+                        pela Fundação de Apoio à Escola Técnica (FAETEC) - Visconde
+                        de Mauá. Sou licenciado em Física pelo Instituto Federal
+                        de Educação, Ciência e Tecnologia do Rio de Janeiro
+                        (IFRJ) - Campus Nilópolis, com experiência acadêmica
+                        internacional na Universidade de Valência (UV), Espanha,
+                        onde cursei o último semestre da graduação em formato
+                        sanduíche.
                     </p>
 
                     <p>
@@ -135,13 +162,14 @@
                 </div>
 
             </div>
-
         </section>
 
 
-        <!-- ÁREAS DO SITE -->
-        <section class="conteudos" id="conteudos">
+        <!-- =====================================
+             ÁREAS DO SITE
+        ====================================== -->
 
+        <section class="conteudos" id="conteudos">
             <div class="container">
 
                 <div class="titulo-secao">
@@ -153,51 +181,74 @@
                 <div class="grade-conteudos">
 
                     <a href="resolucoesdeprovas.html" class="cartao">
+
                         <div class="cartao-icone">01</div>
+
                         <h3>Resoluções de Provas</h3>
+
                         <p>
                             Resoluções e comentários de questões
                             de Física para auxiliar nos estudos.
                         </p>
-                        <span class="cartao-link">Acessar conteúdo →</span>
+
+                        <span class="cartao-link">
+                            Acessar conteúdo <span aria-hidden="true">→</span>
+                        </span>
+
                     </a>
 
                     <a href="producoesbibliograficas.html" class="cartao">
+
                         <div class="cartao-icone">02</div>
+
                         <h3>Produções Bibliográficas</h3>
+
                         <p>
                             Trabalhos acadêmicos, pesquisas e
                             produções relacionadas ao ensino de Física.
                         </p>
-                        <span class="cartao-link">Acessar conteúdo →</span>
+
+                        <span class="cartao-link">
+                            Acessar conteúdo <span aria-hidden="true">→</span>
+                        </span>
+
                     </a>
 
-                    <a href="https://www.youtube.com/channel/UCT3orkTXDz8tudU7cF43AuQ"
-                       class="cartao"
-                       target="_blank"
-                       rel="noopener noreferrer">
+                    <a
+                        href="https://www.youtube.com/channel/UCT3orkTXDz8tudU7cF43AuQ"
+                        class="cartao"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
 
                         <div class="cartao-icone">03</div>
+
                         <h3>YouTube</h3>
+
                         <p>
                             Conteúdos audiovisuais e materiais
                             complementares de Física.
                         </p>
-                        <span class="cartao-link">Visitar canal →</span>
+
+                        <span class="cartao-link">
+                            Visitar canal <span aria-hidden="true">→</span>
+                        </span>
+
                     </a>
 
                 </div>
 
             </div>
-
         </section>
 
     </main>
 
 
-    <!-- RODAPÉ -->
-    <footer class="rodape">
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
 
+    <footer class="rodape">
         <div class="container">
 
             <h2>Vamos nos conectar?</h2>
@@ -206,38 +257,48 @@
 
             <div class="redes-sociais">
 
-                <a href="http://lattes.cnpq.br/6948493407050977"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Currículo Lattes">
+                <a
+                    href="http://lattes.cnpq.br/6948493407050977"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Currículo Lattes"
+                >
                     <img src="logolattes.png" alt="Lattes">
                 </a>
 
-                <a href="https://www.linkedin.com/in/lucas-nunes-rosa-4b1354213/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="LinkedIn">
+                <a
+                    href="https://www.linkedin.com/in/lucas-nunes-rosa-4b1354213/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                >
                     <img src="logolinkedin.png" alt="LinkedIn">
                 </a>
 
-                <a href="https://www.youtube.com/channel/UCT3orkTXDz8tudU7cF43AuQ"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="YouTube">
+                <a
+                    href="https://www.youtube.com/channel/UCT3orkTXDz8tudU7cF43AuQ"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="YouTube"
+                >
                     <img src="logoyoutube.png" alt="YouTube">
                 </a>
 
-                <a href="https://www.instagram.com/fisicaknowhow/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Instagram">
+                <a
+                    href="https://www.instagram.com/fisicaknowhow/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                >
                     <img src="logoinstagram.png" alt="Instagram">
                 </a>
 
-                <a href="https://www.facebook.com/proflucasnunes/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Facebook">
+                <a
+                    href="https://www.facebook.com/proflucasnunes/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                >
                     <img src="logofacebook.png" alt="Facebook">
                 </a>
 
@@ -250,8 +311,8 @@
             </p>
 
         </div>
-
     </footer>
 
 </body>
+
 </html>
