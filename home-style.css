@@ -4,6 +4,7 @@
 ========================================= */
 
 :root {
+    /* Paleta principal */
     --azul-escuro: #101827;
     --azul-medio: #17263D;
     --azul-eletrico: #2563EB;
@@ -11,9 +12,18 @@
     --branco: #F8FAFC;
     --cinza: #CBD5E1;
     --cinza-escuro: #94A3B8;
+
+    /* Cores complementares */
+    --azul-hover: #1D4ED8;
+    --fundo-sobre: #131F30;
+    --fundo-rodape: #0B1220;
+    --borda-suave: #26364D;
+    --borda-cartao: #30415A;
 }
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
@@ -35,12 +45,22 @@ body {
 
 
 /* =========================================
-   2. CABEÇALHO E MENU
+   2. ACESSIBILIDADE
+========================================= */
+
+a:focus-visible {
+    outline: 2px solid var(--azul-claro);
+    outline-offset: 5px;
+}
+
+
+/* =========================================
+   3. CABEÇALHO E MENU
 ========================================= */
 
 .cabecalho {
     background-color: var(--azul-escuro);
-    border-bottom: 1px solid #26364D;
+    border-bottom: 1px solid var(--borda-suave);
     padding: 22px 0;
 }
 
@@ -83,13 +103,14 @@ body {
 }
 
 .menu a:hover,
+.menu a:focus-visible,
 .menu a.ativo {
     color: var(--azul-claro);
 }
 
 
 /* =========================================
-   3. APRESENTAÇÃO PRINCIPAL
+   4. APRESENTAÇÃO PRINCIPAL
 ========================================= */
 
 .apresentacao {
@@ -103,7 +124,7 @@ body {
 
 .apresentacao-conteudo {
     display: grid;
-    grid-template-columns: 1.3fr 0.7fr;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
     align-items: center;
     gap: 80px;
 }
@@ -113,6 +134,7 @@ body {
     font-size: 0.8em;
     font-weight: 900;
     letter-spacing: 2px;
+    line-height: 1.6;
 }
 
 .apresentacao-texto h1 {
@@ -134,30 +156,13 @@ body {
     margin-bottom: 35px;
 }
 
-.botao {
-    display: inline-flex;
-    align-items: center;
-    gap: 15px;
-    background-color: var(--azul-eletrico);
-    color: var(--branco);
-    text-decoration: none;
-    padding: 15px 23px;
-    border-radius: 7px;
-    font-weight: 700;
-    transition: background-color 0.3s, transform 0.3s;
-}
-
-.botao:hover {
-    background-color: #1D4ED8;
-    transform: translateY(-3px);
-}
-
 .apresentacao-imagem {
     display: flex;
     justify-content: center;
 }
 
 .apresentacao-imagem img {
+    display: block;
     width: 100%;
     max-width: 340px;
     aspect-ratio: 4 / 5;
@@ -169,7 +174,64 @@ body {
 
 
 /* =========================================
-   4. SEÇÕES
+   5. BOTÕES DA APRESENTAÇÃO PRINCIPAL
+========================================= */
+
+.botoes-apresentacao {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Propriedades compartilhadas pelos botões */
+
+.botao,
+.botao-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 14px 22px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    transition:
+        background-color 0.3s,
+        color 0.3s,
+        transform 0.3s;
+}
+
+/* Botão principal */
+
+.botao {
+    background-color: var(--azul-eletrico);
+    color: var(--branco);
+}
+
+.botao:hover {
+    background-color: var(--azul-hover);
+    transform: translateY(-3px);
+}
+
+/* Botão secundário */
+
+.botao-secundario {
+    background-color: transparent;
+    color: var(--azul-claro);
+    border-color: var(--azul-claro);
+}
+
+.botao-secundario:hover {
+    background-color: var(--azul-claro);
+    color: var(--azul-escuro);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   6. SEÇÕES DE CONTEÚDO
 ========================================= */
 
 .sobre,
@@ -178,7 +240,7 @@ body {
 }
 
 .sobre {
-    background-color: #131F30;
+    background-color: var(--fundo-sobre);
 }
 
 .titulo-secao {
@@ -212,12 +274,12 @@ body {
 
 
 /* =========================================
-   5. CARTÕES DE CONTEÚDO
+   7. CARTÕES DE CONTEÚDO
 ========================================= */
 
 .grade-conteudos {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
@@ -225,17 +287,24 @@ body {
     display: flex;
     flex-direction: column;
     background-color: var(--azul-medio);
-    border: 1px solid #30415A;
+    border: 1px solid var(--borda-cartao);
     border-radius: 12px;
     padding: 30px;
     min-height: 260px;
     color: var(--branco);
     text-decoration: none;
-    transition: transform 0.3s, border-color 0.3s;
+    overflow-wrap: break-word;
+    transition:
+        transform 0.3s,
+        border-color 0.3s;
 }
 
 .cartao:hover {
     transform: translateY(-7px);
+    border-color: var(--azul-claro);
+}
+
+.cartao:focus-visible {
     border-color: var(--azul-claro);
 }
 
@@ -271,11 +340,11 @@ body {
 
 
 /* =========================================
-   6. RODAPÉ
+   8. RODAPÉ
 ========================================= */
 
 .rodape {
-    background-color: #0B1220;
+    background-color: var(--fundo-rodape);
     padding: 55px 0 25px;
     text-align: center;
 }
@@ -293,6 +362,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     gap: 22px;
     margin: 30px 0;
 }
@@ -302,7 +372,9 @@ body {
     width: 25px;
     height: 25px;
     object-fit: contain;
-    transition: transform 0.3s, opacity 0.3s;
+    transition:
+        transform 0.3s,
+        opacity 0.3s;
 }
 
 .redes-sociais a:hover img {
@@ -312,19 +384,21 @@ body {
 
 .rodape-linha {
     height: 1px;
-    background-color: #26364D;
+    background-color: var(--borda-suave);
     margin: 35px 0 20px;
 }
 
-.copyright {
+.rodape .copyright {
     font-size: 0.85em;
     color: var(--cinza-escuro);
 }
 
 
 /* =========================================
-   7. RESPONSIVIDADE
+   9. RESPONSIVIDADE
 ========================================= */
+
+/* Tablets e telas intermediárias */
 
 @media screen and (max-width: 850px) {
 
@@ -339,15 +413,18 @@ body {
     }
 
     .apresentacao-conteudo {
-        grid-template-columns: 1fr 0.8fr;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
         gap: 35px;
     }
 
     .grade-conteudos {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
 }
+
+
+/* Celulares */
 
 @media screen and (max-width: 600px) {
 
@@ -365,7 +442,7 @@ body {
     }
 
     .apresentacao-conteudo {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         text-align: center;
         gap: 45px;
     }
@@ -377,6 +454,11 @@ body {
 
     .apresentacao-imagem img {
         max-width: 260px;
+    }
+
+    .botoes-apresentacao {
+        flex-direction: column;
+        align-items: stretch;
     }
 
     .sobre,
@@ -394,7 +476,7 @@ body {
     }
 
     .grade-conteudos {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .cartao {
@@ -403,52 +485,30 @@ body {
 
 }
 
+
 /* =========================================
-   8. BOTÕES DA APRESENTAÇÃO PRINCIPAL
+   10. PREFERÊNCIA POR MOVIMENTO REDUZIDO
 ========================================= */
 
-.botoes-apresentacao {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
+@media (prefers-reduced-motion: reduce) {
 
-.botao-secundario {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--azul-claro);
-    background-color: transparent;
-    border: 1px solid var(--azul-claro);
-    text-decoration: none;
-    padding: 14px 22px;
-    border-radius: 7px;
-    font-weight: 700;
-    transition: background-color 0.3s,
-                color 0.3s,
-                transform 0.3s;
-}
-
-.botao-secundario:hover {
-    background-color: var(--azul-claro);
-    color: var(--azul-escuro);
-    transform: translateY(-3px);
-}
-
-
-/* Adaptação dos botões para celulares */
-
-@media screen and (max-width: 600px) {
-
-    .botoes-apresentacao {
-        flex-direction: column;
-        align-items: stretch;
+    html {
+        scroll-behavior: auto;
     }
 
-    .botoes-apresentacao .botao,
-    .botao-secundario {
-        justify-content: center;
+    .menu a,
+    .botao,
+    .botao-secundario,
+    .cartao,
+    .redes-sociais img {
+        transition: none;
+    }
+
+    .botao:hover,
+    .botao-secundario:hover,
+    .cartao:hover,
+    .redes-sociais a:hover img {
+        transform: none;
     }
 
 }
