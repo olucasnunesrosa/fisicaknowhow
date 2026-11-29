@@ -437,6 +437,10 @@ a:focus-visible {
 
 @media screen and (max-width: 850px) {
 
+.sobre-conteudo p {
+    text-align: left;
+}
+   
     .cabecalho-conteudo {
         flex-direction: column;
         gap: 20px;
