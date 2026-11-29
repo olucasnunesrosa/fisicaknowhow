@@ -1,122 +1,404 @@
 
-/*Código do design de todas as páginas do site.*/
+/* =========================================
+   1. CONFIGURAÇÕES GERAIS
+========================================= */
+
+:root {
+    --azul-escuro: #101827;
+    --azul-medio: #17263D;
+    --azul-eletrico: #2563EB;
+    --azul-claro: #60A5FA;
+    --branco: #F8FAFC;
+    --cinza: #CBD5E1;
+    --cinza-escuro: #94A3B8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-	background: #1C1C1C; /*Cor de fundo do site.*/
-	width: 940px; /*Largura máxima ocupada pelo site no dispositivo do usuário.*/
-	margin: 0 auto; /*Margem automática do site.*/
-	font-family: 'Lato', sans-serif; /*Fonte da letra utilizada em todo o site.*/
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 0 auto;
 }
 
 
-/*Código do design do cabeçalho de todas as páginas do site.*/
-header {
-	color: #4169E1; /*Cor da fonte utilizada no cabeçalho.*/
-	font-size: 5em; /*Tamanho da fonte utilizada no cabeçalho.*/
-	text-align: center; /*Cabeçalho alinhado ao centro da página.*/
-	font-weight: bold; /*A fonte do cabeçalho está em negrito.*/
-	margin-top: 40px; /*O cabeçalho terá uma margem superior de 40 pixels.*/
-	margin-bottom: 80px; /*O cabeçalho terá uma margem inferior de 80 pixels.*/
+/* =========================================
+   2. CABEÇALHO E MENU
+========================================= */
+
+.cabecalho {
+    background-color: var(--azul-escuro);
+    border-bottom: 1px solid #26364D;
+    padding: 22px 0;
+}
+
+.cabecalho-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.marca {
+    display: flex;
+    flex-direction: column;
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 1.25em;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.marca-destaque {
+    color: var(--azul-claro);
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: var(--cinza);
+    text-decoration: none;
+    font-size: 0.95em;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: var(--azul-claro);
 }
 
 
-/*Código do design do menu de navegação principal.*/
-.menuprincipal {
-	position: absolute; /*A posição do menu principal é absoluta em relação a todo o site.*/
-	font-size: 2em;  /*Tamanho da fonte do menu principal.*/
-	font-weight: bold; /*A fonte do menu principal está em negrito.*/
+/* =========================================
+   3. APRESENTAÇÃO PRINCIPAL
+========================================= */
+
+.apresentacao {
+    background: linear-gradient(
+        135deg,
+        var(--azul-escuro),
+        var(--azul-medio)
+    );
+    padding: 85px 0;
+}
+
+.apresentacao-conteudo {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.etiqueta {
+    color: var(--azul-claro);
+    font-size: 0.8em;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.apresentacao-texto h1 {
+    font-size: clamp(2.5rem, 5vw, 4.3rem);
+    line-height: 1.1;
+    margin: 20px 0;
+    font-weight: 900;
+}
+
+.apresentacao-texto h1 span {
+    color: var(--azul-claro);
+}
+
+.apresentacao-texto p {
+    color: var(--cinza);
+    font-size: 1.15em;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 35px;
+}
+
+.botao {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--azul-eletrico);
+    color: var(--branco);
+    text-decoration: none;
+    padding: 15px 23px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.botao:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-3px);
+}
+
+.apresentacao-imagem {
+    display: flex;
+    justify-content: center;
+}
+
+.apresentacao-imagem img {
+    width: 100%;
+    max-width: 340px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid var(--azul-eletrico);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
 }
 
 
-.menuprincipal li {
-	margin-bottom: 20px; /*Margem inferior de todos os elementos da lista de navegação do menu principal.*/
+/* =========================================
+   4. SEÇÕES
+========================================= */
+
+.sobre,
+.conteudos {
+    padding: 85px 0;
+}
+
+.sobre {
+    background-color: #131F30;
+}
+
+.titulo-secao {
+    margin-bottom: 35px;
+}
+
+.titulo-secao h2 {
+    font-size: 2.2em;
+    margin: 12px 0;
+    font-weight: 900;
+}
+
+.linha-destaque {
+    width: 65px;
+    height: 4px;
+    background-color: var(--azul-eletrico);
+    border-radius: 5px;
+}
+
+.sobre-conteudo {
+    max-width: 900px;
+}
+
+.sobre-conteudo p {
+    color: var(--cinza);
+    font-size: 1.05em;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    text-align: justify;
 }
 
 
-nav a {
-	color: #FFFFFF; /*Cor da fonte de todos os elementos da lista de navegação do menu principal E da lista de todos os elementos da lista de contatos.*/
-	text-decoration: none; /*Os links não terão decoração de links.*/
+/* =========================================
+   5. CARTÕES DE CONTEÚDO
+========================================= */
+
+.grade-conteudos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cartao {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--azul-medio);
+    border: 1px solid #30415A;
+    border-radius: 12px;
+    padding: 30px;
+    min-height: 260px;
+    color: var(--branco);
+    text-decoration: none;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-7px);
+    border-color: var(--azul-claro);
+}
+
+.cartao-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background-color: var(--azul-eletrico);
+    border-radius: 8px;
+    font-weight: 900;
+    margin-bottom: 22px;
+}
+
+.cartao h3 {
+    font-size: 1.25em;
+    margin: 0 0 15px;
+}
+
+.cartao p {
+    color: var(--cinza);
+    font-size: 0.95em;
+    line-height: 1.7;
+    margin: 0 0 20px;
+}
+
+.cartao-link {
+    color: var(--azul-claro);
+    font-weight: 700;
+    margin-top: auto;
 }
 
 
-nav a:hover {
-	color: #4169E1; /*Quando o mouse passar por cima de todos os links do site, a fonte terá a cor #4169E1.*/
+/* =========================================
+   6. RODAPÉ
+========================================= */
+
+.rodape {
+    background-color: #0B1220;
+    padding: 55px 0 25px;
+    text-align: center;
 }
 
-
-/*Código do design do bloco de contatos + descrição (na página "Home").*/
-#meuensaio08112026 {
-	float: left; /*A minha foto permitirá que eu insira elementos ao lado direito dela*/
-	width: 25%; /*A minha foto terá um tamanho máximo de 25% da página do usuário*/
-	margin: 0 15px 15px 55%; /* A minha foto terá 0px de margem superior, 15xp de margem à direita, 15px de margem inferior e 55% de margem à esquerda*/
+.rodape h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
 }
 
-
-#meuensaio08112026:hover {
-	opacity: 0.8; /*Quando o mouse estiver por cima da minha foto, a imagem terá uma opacidade de valor 0.8*/
-	transition: 300ms; /*Esta é a velocidade da mudança de opacidade*/
+.rodape p {
+    color: var(--cinza);
 }
 
-
-.contatos {
-	color: #FF8C00; /*Esta é a cor da fonte do título do bloco de contatos*/
-	font-size: 2em; /*Este é o tamanho da fonte do título do bloco de contatos*/
-	font-weight: bold; /*A fonte do título do bloco de contatos está em negrito*/
-	margin-bottom: 20px;  /*O título do bloco de contatos possui uma margem inferior de 20px*/
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin: 30px 0;
 }
 
-
-.listadecontatos li {
-	font-size: 1.3em; /*Este é o tamanho da fonte de todos os elementos da lista de contatos*/
-	margin-bottom: 5px; /*Todos os elemtnos da lista do bloco de contatos terão uma margem inferior de 5px*/
+.redes-sociais img {
+    display: block;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    transition: transform 0.3s, opacity 0.3s;
 }
 
-
-.listadecontatos li:before {
-	content: "\2605"; /*Antes de todos os elementos da lista de contatos aparecerá o símbolo de "estrelinha".*/
-	color: #FF8C00; /*Esta é a cor de todas as estrelinhas*/
-	font-size: 1.1em; /*Este é o tamanho de todas as estrelinhas.*/
-	margin-right: 10px; /*Todas as estrelinhas terão uma margem à direita de 10px.*/
+.redes-sociais a:hover img {
+    transform: translateY(-4px);
+    opacity: 0.7;
 }
 
-
-.descrição {
-	clear: left; /*Este código faz com que o texto da descrição não permita um elemento à sua esquerda.*/
-	color: #FFFFFF; /*Esta é a cor da fonte do texto de descrição.*/
-	font-size: 1.3em; /*Este é o tamanho da fonte do texto de descrição.*/
-	text-align: justify; /*O texto de descrição está justificado nas laterais.*/
-	line-height: normal; /*Este é o expaçamento entre todas as linhas do texto de descrição.*/
-	max-width: 420px; /*O texto de descrição tem uma largura máxima de 420px.*/
-	margin-left: 55%; /*O texto de descrição tem uma margem à esquerda de 55%.*/
+.rodape-linha {
+    height: 1px;
+    background-color: #26364D;
+    margin: 35px 0 20px;
 }
-
-
-.descrição em {
-	font-style: italic; /*Todos os elementos que estiverem entre <em></em> estarão em itálico*/
-}
-
-
-/*Código do design de rodapé de todas as páginas do site*/
-footer {
-	text-align: center; /*O rodapé está alinhado ao centro*/
-  	line-height: normal; /*Este é o expaçamento entre todas as linhas do rodapé.*/
-  	padding-top: 50px; /*O rodapé tem uma margem interna de 50px.*/
-  	padding-bottom: 20px; /*O rodapé tem uma margem interna de 20px.*/
-}
-
 
 .copyright {
-	color: #FFFFFF; /*Esta é a cor da fonte do texto do rodapé.*/
-	font-size: 1em;  /*Este é o tamanho do texto da fonte do rodapé.*/
+    font-size: 0.85em;
+    color: var(--cinza-escuro);
 }
 
 
-#logotipos {
-	display: inline; /*Todas as imagens do rodapé possuem display inline.*/
-	width: 20px; /*Todas as imagens do rodapé possuem largura de 20px.*/
-	margin-bottom: 5px; /*Todas as imagens do rodapé possuem uma margem inferior de 5px.*/
+/* =========================================
+   7. RESPONSIVIDADE
+========================================= */
+
+@media screen and (max-width: 850px) {
+
+    .cabecalho-conteudo {
+        flex-direction: column;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .apresentacao-conteudo {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 35px;
+    }
+
+    .grade-conteudos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }
 
+@media screen and (max-width: 600px) {
 
-#logotipos:hover {
-	width: 22px; /*Quando o mouse passar por cima de uma imagem do rodapé, ela terá largura de 22px.*/
+    .cabecalho {
+        padding: 25px 0;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        gap: 17px;
+    }
+
+    .apresentacao {
+        padding: 60px 0;
+    }
+
+    .apresentacao-conteudo {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 45px;
+    }
+
+    .apresentacao-texto p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .apresentacao-imagem img {
+        max-width: 260px;
+    }
+
+    .sobre,
+    .conteudos {
+        padding: 60px 0;
+    }
+
+    .titulo-secao h2 {
+        font-size: 1.8em;
+    }
+
+    .sobre-conteudo p {
+        text-align: left;
+        font-size: 1em;
+    }
+
+    .grade-conteudos {
+        grid-template-columns: 1fr;
+    }
+
+    .cartao {
+        min-height: 230px;
+    }
+
 }
