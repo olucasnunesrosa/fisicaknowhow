@@ -44,15 +44,16 @@ body {
 }
 
 
-/* =========================================
+/* ========================================
    2. ACESSIBILIDADE
-========================================= */
+======================================== */
 
 a:focus-visible {
     outline: 2px solid var(--azul-claro);
     outline-offset: 5px;
+}
 
-   .link-acessibilidade {
+.link-acessibilidade {
     position: fixed;
     top: 12px;
     left: 12px;
@@ -68,7 +69,6 @@ a:focus-visible {
 
 .link-acessibilidade:focus {
     transform: translateY(0);
-}
 }
 
 
