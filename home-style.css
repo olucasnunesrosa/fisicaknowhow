@@ -54,7 +54,7 @@ a:focus-visible {
 
 .link-acessibilidade {
     position: fixed;
-    top: 12px;
+    top: -200px;
     left: 12px;
     z-index: 1000;
     padding: 12px 20px;
@@ -63,17 +63,11 @@ a:focus-visible {
     font-weight: 700;
     text-decoration: none;
     border-radius: 7px;
-    max-width: calc(100% - 24px);
-    overflow-wrap: break-word;
-    transform: translateY(calc(-100% - 24px));
 }
 
 .link-acessibilidade:focus {
-    transform: translateY(0);
-    outline: 2px solid var(--branco);
-    outline-offset: 3px;
+    top: 12px;
 }
-
 
 /* =========================================
    3. CABEÇALHO E MENU
