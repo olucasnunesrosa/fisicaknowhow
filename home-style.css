@@ -402,3 +402,53 @@ body {
     }
 
 }
+
+/* =========================================
+   8. BOTÕES DA APRESENTAÇÃO PRINCIPAL
+========================================= */
+
+.botoes-apresentacao {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.botao-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--azul-claro);
+    background-color: transparent;
+    border: 1px solid var(--azul-claro);
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: background-color 0.3s,
+                color 0.3s,
+                transform 0.3s;
+}
+
+.botao-secundario:hover {
+    background-color: var(--azul-claro);
+    color: var(--azul-escuro);
+    transform: translateY(-3px);
+}
+
+
+/* Adaptação dos botões para celulares */
+
+@media screen and (max-width: 600px) {
+
+    .botoes-apresentacao {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .botoes-apresentacao .botao,
+    .botao-secundario {
+        justify-content: center;
+    }
+
+}
