@@ -1,0 +1,380 @@
+/* FÍSICA KNOW HOW — Estilos compartilhados */
+
+/* =========================================
+   RESET CSS
+========================================= */
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* =========================================
+   0. FONTES LOCAIS
+========================================= */
+
+@font-face {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/lato-v25-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('fonts/lato-v25-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url('fonts/lato-v25-latin-900.woff2') format('woff2');
+}
+
+/* =========================================
+   1. CONFIGURAÇÕES GERAIS
+========================================= */
+
+:root {
+    /* Paleta principal */
+    --azul-escuro: #101827;
+    --azul-medio: #17263D;
+    --azul-eletrico: #2563EB;
+    --azul-claro: #60A5FA;
+    --branco: #F8FAFC;
+    --cinza: #CBD5E1;
+    --cinza-escuro: #94A3B8;
+
+    /* Cores complementares */
+    --azul-hover: #1D4ED8;
+    --fundo-sobre: #131F30;
+    --fundo-rodape: #0B1220;
+    --borda-suave: #26364D;
+    --borda-cartao: #30415A;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   2. ACESSIBILIDADE
+======================================== */
+
+a:focus-visible {
+    outline: 2px solid var(--azul-claro);
+    outline-offset: 5px;
+}
+
+.link-acessibilidade {
+    position: fixed;
+    top: -200px;
+    left: 12px;
+    z-index: 1000;
+    padding: 12px 20px;
+    background-color: var(--azul-claro);
+    color: var(--azul-escuro);
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.link-acessibilidade:focus {
+    top: 12px;
+}
+
+/* =========================================
+   3. CABEÇALHO E MENU
+========================================= */
+
+.cabecalho {
+    background-color: var(--azul-escuro);
+    border-bottom: 1px solid var(--borda-suave);
+    padding: 22px 0;
+}
+
+.cabecalho-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.marca {
+    display: flex;
+    flex-direction: column;
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 1.25em;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.marca-destaque {
+    color: var(--azul-claro);
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: var(--cinza);
+    text-decoration: none;
+    font-size: 0.95em;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+.menu a.ativo {
+    color: var(--azul-claro);
+}
+
+/* ELEMENTOS TIPOGRÁFICOS COMPARTILHADOS */
+
+.etiqueta {
+    color: var(--azul-claro);
+    font-size: 0.8em;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.6;
+}
+
+.titulo-secao {
+    margin-bottom: 35px;
+}
+
+.titulo-secao h2 {
+    font-size: 2.2em;
+    margin: 12px 0;
+    font-weight: 900;
+}
+
+.linha-destaque {
+    width: 65px;
+    height: 4px;
+    background-color: var(--azul-eletrico);
+    border-radius: 5px;
+}
+
+/* =========================================
+   8. RODAPÉ
+========================================= */
+
+.rodape {
+    background-color: var(--fundo-rodape);
+    padding: 35px 0 25px;
+    text-align: center;
+}
+
+.rodape h2 {
+    color: var(--cinza);
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 25px;
+}
+
+.rodape p {
+    color: var(--cinza);
+}
+
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3px;
+    margin: 0 0 25px;
+}
+
+.redes-sociais a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+}
+
+.redes-sociais img {
+    display: block;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    transition:
+        transform 0.3s,
+        opacity 0.3s;
+}
+
+.redes-sociais a:hover img {
+    transform: translateY(-4px);
+    opacity: 0.7;
+}
+
+.rodape-linha {
+    height: 1px;
+    background-color: var(--borda-suave);
+    margin: 35px 0 20px;
+}
+
+.rodape .copyright {
+    font-size: 0.85em;
+    color: var(--cinza-escuro);
+}
+
+/* RESPONSIVIDADE — TABLETS */
+@media screen and (max-width: 850px) {
+
+    .cabecalho-conteudo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .marca {
+        align-items: center;
+        text-align: center;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+}
+
+/* RESPONSIVIDADE — CELULARES */
+@media screen and (max-width: 600px) {
+
+    .cabecalho {
+        padding: 18px 0;
+    }
+
+    .cabecalho-conteudo {
+        gap: 16px;
+    }
+
+    .menu ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 18px;
+    }
+
+    .menu li:first-child {
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu a {
+        display: inline-block;
+        font-size: 0.85rem;
+        padding: 6px 0;
+    }
+
+    .etiqueta {
+        font-size: 0.75rem;
+        letter-spacing: 1.5px;
+    }
+
+    .titulo-secao {
+        margin-bottom: 25px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 1.8em;
+    }
+
+}
+
+/* PREFERÊNCIA POR MOVIMENTO REDUZIDO */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .menu a,
+    .redes-sociais img {
+        transition: none;
+    }
+
+    .redes-sociais a:hover img {
+        transform: none;
+    }
+}
