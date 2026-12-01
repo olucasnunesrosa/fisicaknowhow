@@ -210,3 +210,30 @@
     }
 
 }
+
+/* =========================================
+   ÍCONES DOS TÍTULOS DAS CATEGORIAS
+========================================= */
+
+.categoria-provas h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icone-categoria {
+    width: 30px;
+    height: 30px;
+    color: var(--azul-claro);
+    flex-shrink: 0;
+}
+
+@media screen and (max-width: 600px) {
+
+    .icone-categoria {
+        width: 26px;
+        height: 26px;
+    }
+
+}
+
