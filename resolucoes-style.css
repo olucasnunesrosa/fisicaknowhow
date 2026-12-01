@@ -1,0 +1,212 @@
+/* =========================================
+   FÍSICA KNOW HOW
+   PÁGINA: RESOLUÇÕES DE PROVAS
+========================================= */
+
+
+/* =========================================
+   1. APRESENTAÇÃO DA PÁGINA
+========================================= */
+
+.apresentacao-provas {
+    background: linear-gradient(
+        135deg,
+        var(--azul-escuro),
+        var(--azul-medio)
+    );
+    padding: 65px 0;
+}
+
+.apresentacao-provas h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.apresentacao-provas p {
+    color: var(--cinza);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+
+/* =========================================
+   2. CATÁLOGO DE PROVAS
+========================================= */
+
+.catalogo-provas {
+    padding: 65px 0 80px;
+}
+
+.categoria-provas + .categoria-provas {
+    margin-top: 55px;
+}
+
+.categoria-provas h2 {
+    font-size: 1.6rem;
+    font-weight: 900;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.categoria-provas .linha-destaque {
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   3. GRADE DE CARTÕES
+========================================= */
+
+.grade-provas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* =========================================
+   4. CARTÕES DOS PROCESSOS SELETIVOS
+========================================= */
+
+.cartao-prova {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 18px;
+
+    min-height: 155px;
+    padding: 25px;
+
+    background-color: var(--azul-medio);
+    border: 1px solid var(--borda-cartao);
+    border-radius: 12px;
+
+    color: var(--branco);
+    text-decoration: none;
+    overflow-wrap: break-word;
+
+    transition:
+        transform 0.3s,
+        border-color 0.3s,
+        background-color 0.3s;
+}
+
+.cartao-prova:hover {
+    transform: translateY(-4px);
+    border-color: var(--azul-claro);
+}
+
+.cartao-prova:focus-visible {
+    border-color: var(--azul-claro);
+}
+
+.nome-prova {
+    display: block;
+    color: var(--branco);
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.sigla-prova {
+    display: block;
+    color: var(--azul-claro);
+    font-size: 1rem;
+    font-weight: 900;
+    line-height: 1.4;
+    margin-top: 8px;
+}
+
+.acessar-prova {
+    color: var(--azul-claro);
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-top: auto;
+}
+
+
+/* =========================================
+   5. RESPONSIVIDADE
+========================================= */
+
+/* Tablets */
+
+@media screen and (max-width: 850px) {
+
+    .apresentacao-provas {
+        padding: 50px 0;
+    }
+
+    .catalogo-provas {
+        padding: 50px 0 60px;
+    }
+
+    .grade-provas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+}
+
+
+/* Celulares */
+
+@media screen and (max-width: 600px) {
+
+    .apresentacao-provas {
+        padding: 35px 0;
+    }
+
+    .apresentacao-provas h1 {
+        font-size: 2rem;
+    }
+
+    .apresentacao-provas p {
+        font-size: 1rem;
+    }
+
+    .catalogo-provas {
+        padding: 40px 0 50px;
+    }
+
+    .categoria-provas + .categoria-provas {
+        margin-top: 40px;
+    }
+
+    .categoria-provas h2 {
+        font-size: 1.4rem;
+    }
+
+    .grade-provas {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .cartao-prova {
+        min-height: 130px;
+        padding: 22px;
+    }
+
+}
+
+
+/* =========================================
+   6. ACESSIBILIDADE — MOVIMENTO REDUZIDO
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cartao-prova {
+        transition: none;
+    }
+
+    .cartao-prova:hover {
+        transform: none;
+    }
+
+}
