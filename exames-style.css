@@ -233,7 +233,7 @@
 
     min-height: 44px;
 
-    color: var(--azul-claro);
+    color: var(--ambar-dourado);
     font-size: 0.95rem;
     font-weight: 700;
     line-height: 1.5;
@@ -244,10 +244,9 @@
 
 .voltar-catalogo:hover,
 .voltar-catalogo:focus-visible {
-    color: var(--branco);
+    color: var(--ambar-hover);
     text-decoration: underline;
 }
-
 
 /* =========================================
    7. RESPONSIVIDADE
