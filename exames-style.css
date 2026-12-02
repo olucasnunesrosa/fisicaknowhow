@@ -40,9 +40,10 @@
 }
 
 .breadcrumb a:hover,
-.breadcrumb a:focus-visible {
-    color: var(--azul-claro);
-    text-decoration: underline;
+.breadcrumb a:focus-visible,
+.breadcrumb a:active {
+    color: var(--ambar-dourado);
+    text-decoration: none;
 }
 
 .breadcrumb [aria-current="page"] {
