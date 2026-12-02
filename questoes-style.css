@@ -1,0 +1,99 @@
+/* FÍSICA KNOW HOW — Páginas de questões e resoluções
+   Carregar após base-style.css. */
+
+/* 1. Trilha de navegação */
+.breadcrumb { padding: 22px 0; }
+.breadcrumb ol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: .85rem; line-height: 1.6; }
+.breadcrumb li { display: flex; align-items: center; gap: 8px; min-width: 0; overflow-wrap: anywhere; }
+.breadcrumb li + li::before { content: "/"; color: var(--cinza-escuro); }
+.breadcrumb a { color: var(--branco); text-decoration: none; transition: color .3s; }
+.breadcrumb a:hover, .breadcrumb a:focus-visible, .breadcrumb a:active { color: var(--ambar-dourado); text-decoration: none; }
+.breadcrumb [aria-current="page"] { color: var(--ambar-dourado); font-weight: 700; }
+
+/* 2. Apresentação da edição */
+.apresentacao-edicao { background: linear-gradient(135deg, var(--azul-escuro), var(--azul-medio)); padding: 55px 0; border-bottom: 1px solid var(--borda-suave); }
+.apresentacao-edicao h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 900; line-height: 1.3; margin: 18px 0; overflow-wrap: anywhere; }
+.sigla-edicao { display: block; color: var(--azul-claro); margin-top: 8px; }
+.apresentacao-edicao .linha-destaque { margin-bottom: 20px; }
+.apresentacao-edicao p { color: var(--cinza); font-size: 1.1rem; line-height: 1.8; max-width: 750px; }
+.metadados-edicao { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.metadados-edicao li { padding: 8px 12px; border: 1px solid var(--borda-cartao); border-radius: 7px; color: var(--cinza); font-size: .9rem; line-height: 1.5; }
+
+/* 3. Seções de conteúdo */
+.conteudo-edicao { padding: 60px 0 70px; }
+.secao-edicao + .secao-edicao { margin-top: 45px; }
+.secao-edicao h2 { font-size: 1.8rem; font-weight: 900; line-height: 1.4; margin-bottom: 12px; }
+.secao-edicao .linha-destaque { margin-bottom: 20px; }
+.instrucao-secao { color: var(--cinza); line-height: 1.6; margin-bottom: 25px; }
+
+/* 4. Documentos */
+.grade-documentos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.cartao-documento { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 28px; background: var(--azul-medio); border: 1px solid var(--borda-cartao); border-radius: 12px; color: var(--branco); text-decoration: none; overflow-wrap: anywhere; transition: transform .3s, border-color .3s; }
+.cartao-documento:hover { transform: translateY(-4px); border-color: var(--azul-claro); }
+.cartao-documento:focus-visible { border-color: var(--azul-claro); }
+.icone-documento { display: block; width: 32px; height: 32px; color: var(--ambar-dourado); flex-shrink: 0; }
+.nome-documento { font-size: 1.2rem; font-weight: 900; line-height: 1.4; }
+.descricao-documento { color: var(--cinza); font-size: .95rem; line-height: 1.5; }
+.acessar-documento { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; max-width: 100%; padding: 10px 16px; border: 1px solid var(--ambar-dourado); border-radius: 7px; color: var(--ambar-dourado); font-size: .9rem; font-weight: 700; line-height: 1.5; margin-top: auto; }
+.cartao-documento:hover .acessar-documento, .cartao-documento:focus-visible .acessar-documento { background: var(--ambar-dourado); color: var(--azul-escuro); }
+
+/* 5. Índice de questões */
+.indice-questoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.indice-questoes a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--ambar-dourado); border-radius: 7px; background: var(--azul-medio); color: var(--ambar-dourado); font-weight: 700; line-height: 1.5; text-decoration: none; transition: background-color .3s, color .3s; }
+.indice-questoes a:hover, .indice-questoes a:focus-visible, .indice-questoes a:active { background: var(--ambar-dourado); color: var(--azul-escuro); }
+
+/* 6. Resoluções — uma coluna */
+.lista-resolucoes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; width: 100%; max-width: 900px; margin: 0 auto; }
+.cartao-questao { min-width: 0; padding: 28px; background: var(--azul-medio); border: 1px solid var(--borda-cartao); border-radius: 12px; scroll-margin-top: 20px; overflow-wrap: anywhere; }
+.cartao-questao:target { border-color: var(--ambar-dourado); }
+.cartao-questao h3 { font-size: 1.4rem; font-weight: 900; line-height: 1.4; margin-bottom: 20px; }
+.numero-questao { display: flex; align-items: center; gap: 8px; color: var(--ambar-dourado); font-size: .85rem; font-weight: 900; line-height: 1.5; letter-spacing: 1px; margin-bottom: 10px; }
+.numero-questao svg { width: 24px; height: 24px; flex-shrink: 0; }
+.identificacao-video { color: var(--cinza); font-size: .9rem; line-height: 1.6; margin-top: 14px; }
+
+/* 7. Player sob demanda — botão nativo e iframe inserido pelo JS */
+.player-video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--fundo-rodape); border-radius: 8px; }
+.player-video iframe, .capa-video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; border-radius: inherit; }
+.capa-video { padding: 0; background: var(--fundo-rodape); color: var(--branco); cursor: pointer; font: inherit; }
+.capa-video img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
+.botao-reproduzir { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 68px; height: 48px; border-radius: 12px; background: #FF0033; color: #FFFFFF; }
+.botao-reproduzir svg { width: 24px; height: 24px; }
+.capa-video:hover .botao-reproduzir, .capa-video:focus-visible .botao-reproduzir { background: var(--ambar-dourado); color: var(--azul-escuro); }
+.capa-video:focus-visible, .player-video iframe:focus-visible { outline: 2px solid var(--azul-claro); outline-offset: 5px; }
+.link-youtube, .voltar-exame { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--ambar-dourado); font-size: .95rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
+.link-youtube:hover, .link-youtube:focus-visible, .voltar-exame:hover, .voltar-exame:focus-visible { color: var(--ambar-hover); text-decoration: underline; }
+.navegacao-retorno { margin-top: 40px; }
+.aviso-resolucoes { color: var(--cinza); line-height: 1.6; padding: 20px; border: 1px solid var(--borda-cartao); border-radius: 12px; }
+
+/* 8. Notação científica — restaura efeitos neutralizados pelo reset */
+.conteudo-edicao strong, .conteudo-edicao b { font-weight: 700; }
+.conteudo-edicao em, .conteudo-edicao i { font-style: italic; }
+.conteudo-edicao sup, .conteudo-edicao sub { font-size: .75em; line-height: 0; }
+.conteudo-edicao sup { vertical-align: super; }
+.conteudo-edicao sub { vertical-align: sub; }
+
+/* 9. Responsividade */
+@media screen and (max-width: 850px) {
+    .apresentacao-edicao { padding: 45px 0; }
+    .conteudo-edicao { padding: 50px 0 60px; }
+}
+@media screen and (max-width: 600px) {
+    .breadcrumb { padding: 18px 0; }
+    .breadcrumb ol { font-size: .8rem; }
+    .apresentacao-edicao { padding: 35px 0; }
+    .apresentacao-edicao p { font-size: 1rem; }
+    .conteudo-edicao { padding: 40px 0 50px; }
+    .secao-edicao + .secao-edicao { margin-top: 35px; }
+    .secao-edicao h2 { font-size: 1.5rem; }
+    .grade-documentos { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+    .cartao-documento, .cartao-questao { padding: 20px; }
+    .lista-resolucoes { gap: 20px; }
+    .cartao-questao h3 { font-size: 1.2rem; }
+    .navegacao-retorno { margin-top: 30px; }
+}
+
+/* 10. Movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+    .breadcrumb a, .cartao-documento, .indice-questoes a { transition: none; }
+    .cartao-documento:hover { transform: none; }
+}
