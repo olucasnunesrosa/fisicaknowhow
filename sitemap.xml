@@ -1,16 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
     <url>
         <loc>https://olucasnunesrosa.github.io/fisicaknowhow/</loc>
     </url>
-
     <url>
         <loc>https://olucasnunesrosa.github.io/fisicaknowhow/resolucoesdeprovas.html</loc>
     </url>
-
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/enem-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/uerj-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/fuvest-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/unicamp-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/eear-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/en-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/afa-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/espcex-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/ime-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/ita-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/enade-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/cpii-provas.html</loc>
+    </url>
+    <url>
+        <loc>https://olucasnunesrosa.github.io/fisicaknowhow/ppgecmpufop-provas.html</loc>
+    </url>
     <url>
         <loc>https://olucasnunesrosa.github.io/fisicaknowhow/producoesbibliograficas.html</loc>
     </url>
-
 </urlset>
