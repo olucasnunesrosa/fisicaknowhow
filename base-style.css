@@ -205,7 +205,7 @@ a:focus-visible {
 .menu a:hover,
 .menu a:focus-visible,
 .menu a.ativo {
-    color: var(--azul-claro);
+    color: var(--ambar-dourado);
 }
 
 /* ELEMENTOS TIPOGRÁFICOS COMPARTILHADOS */
