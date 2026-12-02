@@ -95,7 +95,10 @@ table {
     --cinza-escuro: #94A3B8;
 
     /* Cores complementares */
-    --azul-hover: #1D4ED8;
+    /* Cores complementares */
+	--azul-hover: #1D4ED8;
+	--verde-esmeralda: #34D399;
+	--verde-hover: #6EE7B7;
     --fundo-sobre: #131F30;
     --fundo-rodape: #0B1220;
     --borda-suave: #26364D;
