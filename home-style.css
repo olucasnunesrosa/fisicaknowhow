@@ -442,8 +442,8 @@ a:focus-visible {
     justify-content: center;
     width: 45px;
     height: 45px;
-    background-color: var(--azul-eletrico);
-    color: var(--branco);
+    background-color: rgba(52, 211, 153, 0.12);
+    color: var(--verde-esmeralda);
     border-radius: 8px;
     margin-bottom: 22px;
     flex-shrink: 0;
@@ -468,9 +468,14 @@ a:focus-visible {
 }
 
 .cartao-link {
-    color: var(--azul-claro);
+    color: var(--verde-esmeralda);
     font-weight: 700;
     margin-top: auto;
+}
+
+.cartao:hover .cartao-link,
+.cartao:focus-visible .cartao-link {
+    color: var(--verde-hover);
 }
 
 
