@@ -167,7 +167,7 @@
     display: block;
     width: 32px;
     height: 32px;
-    color: var(--azul-claro);
+    color: var(--ambar-dourado);
     flex-shrink: 0;
 }
 
@@ -195,11 +195,26 @@
 /* Link de acesso */
 
 .acessar-edicao {
-    color: var(--azul-claro);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    min-height: 44px;
+    max-width: 100%;
+    padding: 10px 16px;
+    border: 1px solid var(--ambar-dourado);
+    border-radius: 7px;
+    color: var(--ambar-dourado);
     font-size: 0.9rem;
     font-weight: 700;
     line-height: 1.5;
     margin-top: auto;
+}
+
+.cartao-edicao:hover .acessar-edicao,
+.cartao-edicao:focus-visible .acessar-edicao {
+    background-color: var(--ambar-dourado);
+    color: var(--azul-escuro);
 }
 
 
