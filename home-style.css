@@ -333,12 +333,12 @@ a:focus-visible {
 /* Botão principal */
 
 .botao {
-    background-color: var(--azul-eletrico);
-    color: var(--branco);
+    background-color: var(--ambar-dourado);
+    color: var(--azul-escuro);
 }
 
 .botao:hover {
-    background-color: var(--azul-hover);
+    background-color: var(--ambar-hover);
     transform: translateY(-3px);
 }
 
@@ -346,12 +346,12 @@ a:focus-visible {
 
 .botao-secundario {
     background-color: transparent;
-    color: var(--azul-claro);
-    border-color: var(--azul-claro);
+    color: var(--ambar-dourado);
+    border-color: var(--ambar-dourado);
 }
 
 .botao-secundario:hover {
-    background-color: var(--azul-claro);
+    background-color: var(--ambar-dourado);
     color: var(--azul-escuro);
     transform: translateY(-3px);
 }
