@@ -47,7 +47,17 @@
 .cartao-questao { min-width: 0; padding: 28px; background: var(--azul-medio); border: 1px solid var(--borda-cartao); border-radius: 12px; scroll-margin-top: 20px; overflow-wrap: anywhere; }
 .cartao-questao:target { border-color: var(--ambar-dourado); }
 .cartao-questao h3 { font-size: 1.4rem; font-weight: 900; line-height: 1.4; margin-bottom: 20px; }
-.numero-questao { display: flex; align-items: center; gap: 8px; color: var(--ambar-dourado); font-size: .85rem; font-weight: 900; line-height: 1.5; letter-spacing: 1px; margin-bottom: 10px; }
+.numero-questao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--ambar-dourado);
+    font-size: 1.1rem;
+    font-weight: 900;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
 .numero-questao svg { width: 24px; height: 24px; flex-shrink: 0; }
 .identificacao-video { color: var(--cinza); font-size: .9rem; line-height: 1.6; margin-top: 14px; }
 
