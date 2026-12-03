@@ -1,0 +1,45 @@
+/* Física Know How — Produções Bibliográficas */
+.breadcrumb { padding:22px 0; }
+.breadcrumb ol,.breadcrumb li { display:flex; align-items:center; flex-wrap:wrap; gap:8px; line-height:1.6; font-size:.85rem; }
+.breadcrumb li+li::before { content:'/'; color:var(--cinza-escuro); }
+.breadcrumb a { color:var(--branco); text-decoration:none; }
+.breadcrumb a:hover,.breadcrumb a:focus-visible,.breadcrumb a:active,.breadcrumb [aria-current="page"] { color:var(--ambar-dourado); }
+.breadcrumb [aria-current="page"] { font-weight:700; }
+.apresentacao-bibliografia { background:linear-gradient(135deg,var(--azul-escuro),var(--azul-medio)); padding:55px 0; border-bottom:1px solid var(--borda-suave); }
+.apresentacao-bibliografia .etiqueta { color:var(--azul-claro); }
+.apresentacao-bibliografia h1 { font-size:clamp(1.8rem,4vw,2.8rem); font-weight:900; line-height:1.3; margin:18px 0; }
+.apresentacao-bibliografia h1 span { color:var(--azul-claro); }
+.apresentacao-bibliografia p { max-width:750px; font-size:1.1rem; line-height:1.8; color:var(--cinza); margin-top:20px; }
+.acervo-bibliografico { padding:60px 0 40px; }
+.acervo-bibliografico h2,.secao-lattes h2 { font-size:1.8rem; font-weight:900; line-height:1.4; margin-bottom:12px; }
+.instrucao-bibliografia { color:var(--cinza); line-height:1.7; margin-top:20px; }
+.grupo-ano { margin-top:36px; }
+.ano-publicacao { display:flex; align-items:center; gap:16px; font-size:1.6rem; font-weight:900; color:var(--azul-claro); margin-bottom:20px; }
+.ano-publicacao::after { content:''; height:1px; flex:1; background:var(--borda-cartao); }
+.cartao-publicacao { background:var(--azul-medio); border:1px solid var(--borda-cartao); border-radius:12px; padding:28px; margin-bottom:24px; overflow-wrap:anywhere; min-width:0; }
+.cartao-publicacao p,.dados-publicacao { line-height:1.7; color:var(--cinza); }
+.cartao-publicacao .tipo-publicacao { display:flex; align-items:center; gap:10px; color:var(--ambar-dourado); font-size:.85rem; font-weight:900; text-transform:uppercase; letter-spacing:.6px; margin-bottom:14px; }
+.cartao-publicacao svg { flex-shrink:0; }
+.cartao-publicacao h4 { font-size:clamp(1.2rem,2.5vw,1.5rem); font-weight:900; line-height:1.4; margin-bottom:12px; }
+.autoria { font-weight:700; }
+.veiculo { margin-top:8px; font-style:italic; }
+.dados-publicacao { margin-top:8px; font-size:.95rem; }
+.dados-publicacao li { color:var(--cinza-escuro); }
+.acoes-publicacao { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+.botao-bibliografia { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; max-width:100%; padding:10px 16px; border:1px solid var(--ambar-dourado); border-radius:7px; background:transparent; color:var(--ambar-dourado); font:inherit; font-size:.95rem; font-weight:700; line-height:1.5; text-decoration:none; cursor:pointer; transition:background-color .2s,color .2s; }
+.botao-bibliografia[hidden] { display:none; }
+.botao-bibliografia:hover,.botao-bibliografia:focus-visible { background:var(--ambar-dourado); color:var(--azul-escuro); }
+.referencia { margin-top:22px; border-top:1px solid var(--borda-cartao); padding-top:12px; }
+.referencia summary { display:flex; align-items:center; gap:10px; min-height:44px; cursor:pointer; font-weight:700; line-height:1.5; list-style:none; }
+.referencia summary::-webkit-details-marker { display:none; }
+.referencia summary svg,.secao-lattes h2 svg { color:var(--ambar-dourado); }
+.referencia summary::after { content:''; width:9px; height:9px; border-right:2px solid var(--ambar-dourado); border-bottom:2px solid var(--ambar-dourado); transform:rotate(45deg); margin-left:auto; margin-right:4px; flex-shrink:0; }
+.referencia[open] summary::after { transform:rotate(225deg); }
+.referencia-conteudo { background:var(--azul-escuro); padding:18px; border-radius:8px; margin-top:10px; }
+.referencia-conteudo .botao-bibliografia { margin-top:16px; }
+.status-copia:not(:empty) { margin-top:10px; }
+.botao-bibliografia:focus-visible,.referencia summary:focus-visible { outline:2px solid var(--azul-claro); outline-offset:4px; }
+.secao-lattes { padding-bottom:50px; }
+.secao-lattes h2 { display:flex; align-items:center; gap:12px; }
+@media(max-width:600px) { .breadcrumb { padding:18px 0; } .apresentacao-bibliografia { padding:35px 0; } .apresentacao-bibliografia p { font-size:1rem; } .acervo-bibliografico { padding:40px 0 20px; } .acervo-bibliografico h2,.secao-lattes h2 { font-size:1.5rem; } .cartao-publicacao { padding:20px; margin-bottom:20px; } .acoes-publicacao { flex-direction:column; } .acoes-publicacao .botao-bibliografia { width:100%; } .referencia-conteudo { padding:14px; } }
+@media(prefers-reduced-motion:reduce) { .botao-bibliografia { transition:none; } }
