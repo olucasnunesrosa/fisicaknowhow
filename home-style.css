@@ -770,7 +770,7 @@ a:focus-visible {
 @media screen and (max-width: 600px) { .sobre-grade { grid-template-columns: minmax(0, 1fr); gap: 28px; } .apresentacao-logo img { max-width: 400px; } }
 
 /* Identidade visual com halo vetorial */
-.apresentacao-logo img { width: min(100%, 280px); height: auto; border-radius: 0; }
+.apresentacao-logo img { width: min(100%, 320px); height: auto; border-radius: 0; }
 
 /* Slogan institucional da marca */
 .apresentacao-logo {
