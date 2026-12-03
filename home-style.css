@@ -769,9 +769,8 @@ a:focus-visible {
 @media screen and (max-width: 850px) { .sobre-grade { gap: 28px; } }
 @media screen and (max-width: 600px) { .sobre-grade { grid-template-columns: minmax(0, 1fr); gap: 28px; } .apresentacao-logo img { max-width: 400px; } }
 
-/* Identidade gráfica com nuvem quântica */
-.apresentacao-logo img { width: 100%; max-width: 400px; height: auto; border-radius: 0; }
-@media screen and (max-width: 600px) { .apresentacao-logo img { max-width: 300px; } }
+/* Identidade visual com halo vetorial */
+.apresentacao-logo img { width: min(100%, 240px); height: auto; border-radius: 0; }
 
 /* Slogan institucional da marca */
 .apresentacao-logo {
@@ -780,7 +779,7 @@ a:focus-visible {
 }
 .slogan-marca {
     margin: 0;
-    font-size: 0.875rem;
+    font-size: clamp(0.875rem, 2vw, 1.125rem);
     font-weight: 400;
     line-height: 1.6;
     letter-spacing: 3px;
