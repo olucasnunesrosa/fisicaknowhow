@@ -292,7 +292,7 @@ a:focus-visible {
     width: 100%;
     max-width: 340px;
     height: auto;
-   aspect-ratio: auto;
+   aspect-ratio: auto 640 / 641;
    object-fit: contain;
     border-radius: 18px;
     border: 3px solid var(--azul-eletrico);
