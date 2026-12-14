@@ -20,3 +20,35 @@
  .menu > ul > li:first-child { width: auto; }
 }
 @media screen and (max-width: 600px) { .menu .menu-conteudos summary { font-size: .85rem; } }
+
+/* Botão comercial — Aulas Particulares */
+.menu a.menu-aulas {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: var(--ambar-dourado);
+    color: #111827;
+    border: 1px solid var(--ambar-dourado);
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.menu a.menu-aulas:hover {
+    background-color: #FCD34D;
+    color: #111827;
+}
+
+.menu a.menu-aulas:focus-visible {
+    outline: 2px solid var(--azul-claro);
+    outline-offset: 4px;
+}
+
+.menu a.menu-aulas.ativo {
+    color: #111827;
+}
+
+@media screen and (max-width: 600px) {
+    .menu a.menu-aulas {
+        padding: 8px 14px;
+    }
+}
