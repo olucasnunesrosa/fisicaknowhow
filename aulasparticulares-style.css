@@ -41,3 +41,24 @@
 .aulas-condicao strong { font-weight: 900; color: var(--branco); }
 @media (max-width: 760px) { .aulas-grid, .aulas-publico-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .aulas-pagina *, .aulas-pagina *::before, .aulas-pagina *::after { animation: none; transition: none; } }
+
+/* Ícone de informação — condições de pagamento */
+.aulas-condicao {
+    display: flex;
+    align-items: flex-start;
+    gap: .75rem;
+}
+
+.aulas-icone-info {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: var(--ambar-dourado);
+    flex-shrink: 0;
+    margin-top: .2rem;
+}
+
+.aulas-condicao > p {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
