@@ -11,7 +11,11 @@
 .menu .menu-conteudos > ul > li { width: auto; text-align: left; }
 .menu .menu-conteudos > ul a { display: block; padding: 12px; line-height: 1.4; }
 @media screen and (max-width: 850px) {
- .menu .menu-conteudos > ul { position: static; margin-top: 6px; width: auto; box-shadow: none; }
+ .menu { position: relative; }
+ .menu > ul { align-items: center; }
+ .menu .menu-conteudos { position: static; }
+ .menu .menu-conteudos > ul { position: absolute; top: 100%; left: 50%; right: auto; transform: translateX(-50%); margin-top: 6px; width: max-content; max-width: 85vw; box-sizing: border-box; }
+ .menu .menu-conteudos > ul > li { width: auto; text-align: left; }
  .menu .menu-conteudos summary { justify-content: center; }
  .menu > ul > li:first-child { width: auto; }
 }
