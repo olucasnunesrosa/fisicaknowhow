@@ -69,7 +69,9 @@
         }
     ]
 }</script>
-<script defer="" src="questoes-script.js?v=1"></script></head>
+<script defer="" src="questoes-script.js?v=1"></script>    <link rel="stylesheet" href="menu-style.css?v=1">
+    <script src="menu.js?v=1" defer></script>
+</head>
 <body>
 <a class="link-acessibilidade" href="#conteudo-principal">
         Ir para o conteúdo principal
@@ -83,25 +85,32 @@
 <span class="marca-destaque">FÍSICA</span>
 <span>KNOW HOW</span>
 </a>
-<nav aria-label="Menu principal" class="menu">
-<ul>
-<li>
+<nav class="menu" aria-label="Menu principal">
+                <ul>
+                    <li>
 <a href="./">
                             Home
                         </a>
 </li>
-<li>
+                    <li>
+                        <details class="menu-conteudos ativo">
+                            <summary>Conteúdos</summary>
+                            <ul>
+                                <li>
 <a aria-current="location" class="ativo" href="resolucoesdeprovas.html">
                             Resoluções de Provas
                         </a>
 </li>
-<li>
+                                <li>
 <a href="producoesbibliograficas.html">
                             Produções Bibliográficas
                         </a>
 </li>
-</ul>
-</nav>
+                            </ul>
+                        </details>
+                    </li>
+                </ul>
+            </nav>
 </div>
 </header>
 <main id="conteudo-principal" tabindex="-1"><nav aria-label="Trilha de navegação" class="breadcrumb"><div class="container"><ol><li><a href="./">Home</a></li><li><a href="resolucoesdeprovas.html">Resoluções de Provas</a></li><li><a href="uerj-provas.html">UERJ</a></li><li><span aria-current="page">2022</span></li></ol></div></nav>

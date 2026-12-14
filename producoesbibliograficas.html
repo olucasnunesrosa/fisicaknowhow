@@ -343,7 +343,9 @@
   ]
 }
 </script>
- </head>
+     <link rel="stylesheet" href="menu-style.css?v=1">
+    <script src="menu.js?v=1" defer></script>
+</head>
  <body>
   <a class="link-acessibilidade" href="#conteudo-principal">
    Ir para o conteúdo principal
@@ -358,25 +360,32 @@
       KNOW HOW
      </span>
     </a>
-    <nav aria-label="Menu principal" class="menu">
-     <ul>
-      <li>
+    <nav class="menu" aria-label="Menu principal">
+                <ul>
+                    <li>
        <a href="./">
         Home
        </a>
       </li>
-      <li>
+                    <li>
+                        <details class="menu-conteudos ativo">
+                            <summary>Conteúdos</summary>
+                            <ul>
+                                <li>
        <a href="resolucoesdeprovas.html">
         Resoluções de Provas
        </a>
       </li>
-      <li>
+                                <li>
        <a aria-current="page" class="ativo" href="producoesbibliograficas.html">
         Produções Bibliográficas
        </a>
       </li>
-     </ul>
-    </nav>
+                            </ul>
+                        </details>
+                    </li>
+                </ul>
+            </nav>
    </div>
   </header>
   <main id="conteudo-principal" tabindex="-1">

@@ -1,0 +1,18 @@
+/* Navegação expansível — Física Know How */
+.menu .menu-conteudos { position: relative; }
+.menu .menu-conteudos summary { display: flex; align-items: center; gap: .5em; cursor: pointer; list-style: none; color: var(--cinza); font-size: .95em; font-weight: 700; padding: 8px 0; }
+.menu .menu-conteudos summary::-webkit-details-marker { display: none; }
+.menu .menu-conteudos summary::after { content: ''; width: .5em; height: .5em; border-right: 2px solid; border-bottom: 2px solid; transform: rotate(45deg); margin-bottom: .25em; }
+.menu .menu-conteudos[open] summary::after { transform: rotate(225deg); margin-bottom: -.25em; }
+.menu .menu-conteudos summary:hover, .menu .menu-conteudos summary:focus-visible, .menu .menu-conteudos.ativo summary { color: var(--ambar-dourado); }
+.menu .menu-conteudos summary:focus-visible { outline: 2px solid var(--azul-claro); outline-offset: 5px; }
+.menu .menu-conteudos:not([open]) > ul { display: none; }
+.menu .menu-conteudos > ul { position: absolute; top: 100%; right: 0; z-index: 100; display: flex; flex-direction: column; align-items: stretch; gap: 0; width: max-content; max-width: 85vw; padding: 8px; background: var(--azul-medio); border: 1px solid var(--borda-suave); border-radius: 8px; box-shadow: 0 8px 24px #0005; }
+.menu .menu-conteudos > ul > li { width: auto; text-align: left; }
+.menu .menu-conteudos > ul a { display: block; padding: 12px; line-height: 1.4; }
+@media screen and (max-width: 850px) {
+ .menu .menu-conteudos > ul { position: static; margin-top: 6px; width: auto; box-shadow: none; }
+ .menu .menu-conteudos summary { justify-content: center; }
+ .menu > ul > li:first-child { width: auto; }
+}
+@media screen and (max-width: 600px) { .menu .menu-conteudos summary { font-size: .85rem; } }
