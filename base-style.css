@@ -380,3 +380,34 @@ a:focus-visible {
         transform: none;
     }
 }
+
+
+/* Link institucional — Política de Privacidade */
+.rodape .rodape-privacidade {
+    margin: 0 0 .5rem;
+}
+
+.rodape .rodape-privacidade a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: .25rem .5rem;
+    color: var(--azul-claro);
+    font-size: .9rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+
+.rodape .rodape-privacidade a:hover,
+.rodape .rodape-privacidade a:focus-visible {
+    color: var(--ambar-dourado);
+}
+
+.rodape .rodape-privacidade a:focus-visible {
+    outline: 2px solid var(--azul-claro);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
