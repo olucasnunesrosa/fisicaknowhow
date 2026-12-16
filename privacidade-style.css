@@ -1,0 +1,135 @@
+/* FÍSICA KNOW HOW — Política de Privacidade */
+.privacidade-pagina {
+    padding-bottom: clamp(3rem, 7vw, 5rem);
+    line-height: 1.7;
+    overflow-wrap: break-word;
+}
+
+.privacidade-hero {
+    padding: clamp(2.75rem, 7vw, 5rem) 0 2rem;
+    text-align: center;
+}
+.privacidade-hero .etiqueta {
+    display: block;
+    margin-bottom: .8rem;
+}
+.privacidade-hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    line-height: 1.2;
+}
+.privacidade-conteudo {
+    max-width: 880px;
+}
+.privacidade-intro {
+    margin-bottom: 2rem;
+    color: var(--cinza);
+}
+.privacidade-intro p,
+.privacidade-texto p {
+    text-align: justify;
+    hyphens: auto;
+}
+.privacidade-intro p + p,
+.privacidade-texto p + p,
+.privacidade-texto ul + p,
+.privacidade-texto p + ul {
+    margin-top: 1rem;
+}
+.privacidade-indice {
+    padding: clamp(1rem, 4vw, 1.75rem);
+    background: var(--azul-medio);
+    border: 1px solid var(--borda-cartao);
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    scroll-margin-top: 1rem;
+}
+.privacidade-indice h2,
+.privacidade-secao h2 {
+    font-size: clamp(1.25rem, 2.8vw, 1.65rem);
+    font-weight: 900;
+    line-height: 1.35;
+    margin-bottom: 1rem;
+}
+.privacidade-indice h2 {
+    color: var(--ambar-dourado);
+}
+.privacidade-indice ul {
+    display: grid;
+    gap: .25rem 1.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.privacidade-indice a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--azul-claro);
+    padding: .4rem .2rem;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    text-decoration-thickness: 1px;
+}
+.privacidade-secao {
+    padding: clamp(1rem, 4vw, 1.75rem);
+    margin-bottom: 1rem;
+    border: 1px solid var(--borda-cartao);
+    border-radius: 12px;
+    background: var(--azul-medio);
+}
+.privacidade-secao h2 {
+    border-left: 3px solid var(--ambar-dourado);
+    padding-left: .75rem;
+    scroll-margin-top: 1.25rem;
+}
+.privacidade-secao h2:target {
+    color: var(--ambar-dourado);
+}
+.privacidade-texto {
+    color: var(--cinza);
+    min-width: 0;
+}
+.privacidade-texto strong {
+    font-weight: 700;
+    color: var(--branco);
+}
+.privacidade-texto ul {
+    list-style: disc;
+    padding-left: 1.35rem;
+}
+.privacidade-texto li + li {
+    margin-top: .4rem;
+}
+.privacidade-texto li::marker {
+    color: var(--ambar-dourado);
+}
+.privacidade-texto a,
+.privacidade-voltar a {
+    color: var(--azul-claro);
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    overflow-wrap: anywhere;
+}
+.privacidade-conteudo a:hover {
+    color: var(--ambar-dourado);
+}
+.privacidade-voltar {
+    margin-top: 2rem;
+    text-align: center;
+}
+.privacidade-voltar a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 700;
+}
+@media (max-width: 650px) {
+    .privacidade-indice ul {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+@media (max-width: 380px) {
+    .privacidade-intro p,
+    .privacidade-texto p {
+        text-align: start;
+    }
+}
