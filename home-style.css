@@ -218,14 +218,20 @@ a:focus-visible {
         var(--azul-escuro),
         var(--azul-medio)
     );
-    padding: 85px 0;
+    padding: 60px 0;
 }
 
 .apresentacao-conteudo {
     display: grid;
-    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
-    align-items: center;
-    gap: 80px;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+}
+
+.apresentacao-texto {
+    width: 100%;
+    max-width: 900px;
+    min-width: 0;
 }
 
 .etiqueta {
@@ -237,9 +243,9 @@ a:focus-visible {
 }
 
 .apresentacao-texto h1 {
-    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
-    line-height: 1.25;
-    margin: 20px 0;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    line-height: 1.2;
+    margin: 0 0 18px;
     font-weight: 900;
 }
 
@@ -251,8 +257,21 @@ a:focus-visible {
     color: var(--cinza);
     font-size: 1.15em;
     line-height: 1.8;
-    max-width: 500px;
-    margin-bottom: 35px;
+    max-width: 600px;
+    margin: 0 auto 28px;
+}
+
+.apresentacao-texto .publico-apresentacao {
+    max-width: 900px;
+    margin: 30px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--borda-suave);
+    color: var(--azul-claro);
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 1.4px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
 }
 
 .sobre-imagem {
@@ -307,8 +326,9 @@ a:focus-visible {
 .botoes-apresentacao {
     display: flex;
     align-items: center;
+    justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 14px;
 }
 
 /* Propriedades compartilhadas pelos botões */
@@ -318,10 +338,13 @@ a:focus-visible {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 15px;
-    padding: 14px 22px;
-    border: 1px solid transparent;
-    border-radius: 7px;
+    gap: 12px;
+    min-height: 56px;
+    min-width: min(250px, 100%);
+    max-width: 100%;
+    padding: 15px 24px;
+    border: 2px solid transparent;
+    border-radius: 8px;
     text-decoration: none;
     font-weight: 700;
     transition:
@@ -335,6 +358,7 @@ a:focus-visible {
 .botao {
     background-color: var(--ambar-dourado);
     color: var(--azul-escuro);
+    box-shadow: 0 6px 22px rgba(251, 191, 36, 0.15);
 }
 
 .botao:hover {
@@ -345,7 +369,7 @@ a:focus-visible {
 /* Botão secundário */
 
 .botao-secundario {
-    background-color: transparent;
+    background-color: rgba(251, 191, 36, 0.045);
     color: var(--ambar-dourado);
     border-color: var(--ambar-dourado);
 }
@@ -583,23 +607,7 @@ a:focus-visible {
     }
 
     .apresentacao {
-        padding: 60px 0;
-    }
-
-    .apresentacao-conteudo {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
-        gap: 30px;
-    }
-
-    .botoes-apresentacao {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-    }
-
-    .botao,
-    .botao-secundario {
-        min-width: 230px;
+        padding: 48px 0;
     }
 
     .sobre,
@@ -651,20 +659,14 @@ a:focus-visible {
         padding: 32px 0 40px;
     }
 
-    .apresentacao-conteudo {
-        grid-template-columns: minmax(0, 1fr);
-        text-align: center;
-        gap: 28px;
-    }
-
     .etiqueta {
         font-size: 0.75rem;
         letter-spacing: 1.5px;
     }
 
     .apresentacao-texto h1 {
-        font-size: clamp(1.5rem, 7.5vw, 2rem);
-        margin: 18px 0;
+        font-size: clamp(1.5rem, 6.8vw, 2rem);
+        margin: 0 0 16px;
     }
 
     .apresentacao-texto p {
@@ -679,12 +681,21 @@ a:focus-visible {
         flex-direction: column;
         align-items: stretch;
         gap: 12px;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    .apresentacao-texto .publico-apresentacao {
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+        margin-top: 24px;
+        padding-top: 16px;
     }
 
     .botao,
     .botao-secundario {
         min-width: 0;
-        min-height: 44px;
+        min-height: 52px;
         padding: 12px 16px;
     }
 
@@ -761,34 +772,11 @@ a:focus-visible {
 
 }
 
-/* Marca na apresentação e fotografia na trajetória */
-.apresentacao-logo { min-width: 0; display: flex; justify-content: center; align-items: center; }
-.apresentacao-logo img { display: block; width: 100%; max-width: 460px; height: auto; border-radius: 18px; }
+/* Fotografia na trajetória */
 .sobre-grade { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: 48px; align-items: start; }
 .sobre-grade .sobre-conteudo { min-width: 0; }
 @media screen and (max-width: 850px) { .sobre-grade { gap: 28px; } }
-@media screen and (max-width: 600px) { .sobre-grade { grid-template-columns: minmax(0, 1fr); gap: 28px; } .apresentacao-logo img { max-width: 400px; } }
-
-/* Identidade visual com halo vetorial */
-.apresentacao-logo img { width: min(100%, 320px); height: auto; border-radius: 0; }
-
-/* Slogan institucional da marca */
-.apresentacao-logo {
-    flex-direction: column;
-    gap: 4px;
-}
-.slogan-marca {
-    margin: 0;
-    font-size: clamp(0.8125rem, 2vw, 0.9375rem);
-    font-weight: 400;
-    line-height: 1.6;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    text-align: center;
-    color: #CBD5E1;
-    max-width: 100%;
-    overflow-wrap: break-word;
-}
+@media screen and (max-width: 600px) { .sobre-grade { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
 
 
 /* Link institucional — Política de Privacidade */
