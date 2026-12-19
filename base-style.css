@@ -182,7 +182,7 @@ a:focus-visible {
 }
 
 .marca-destaque {
-    color: var(--azul-claro);
+    color: #FFFFFF;
 }
 
 .menu ul {
@@ -444,6 +444,7 @@ a:focus-visible {
 .cabecalho .marca > span:last-child {
     grid-row: 2;
     align-self: start;
+    color: #00D7FE;
 }
 
 @media screen and (max-width: 600px) {
