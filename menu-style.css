@@ -52,3 +52,30 @@
         padding: 8px 14px;
     }
 }
+
+/* Materiais — destaque comercial compartilhado por todas as páginas */
+.menu a[href="materiais.html"] {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #00D7FE;
+    color: #101827;
+    border: 1px solid #00D7FE;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.menu a[href="materiais.html"]:hover {
+    background-color: #63E8FF;
+    color: #101827;
+}
+.menu a[href="materiais.html"]:focus-visible {
+    outline: 2px solid var(--azul-claro);
+    outline-offset: 4px;
+}
+.menu a[href="materiais.html"].ativo {
+    color: #101827;
+    box-shadow: inset 0 0 0 2px #101827;
+}
+@media screen and (max-width: 600px) {
+    .menu a[href="materiais.html"] { padding: 8px 14px; }
+}

@@ -430,8 +430,8 @@ a:focus-visible {
 
 .grade-conteudos {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
 }
 
 .cartao {
@@ -440,8 +440,8 @@ a:focus-visible {
     background-color: var(--azul-medio);
     border: 1px solid var(--borda-cartao);
     border-radius: 12px;
-    padding: 30px;
-    min-height: 260px;
+    padding: 23px;
+    min-height: 280px;
     color: var(--branco);
     text-decoration: none;
     overflow-wrap: break-word;
@@ -619,9 +619,6 @@ a:focus-visible {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .cartao:last-child {
-        grid-column: 1 / -1;
-    }
 
 }
 
@@ -739,9 +736,6 @@ a:focus-visible {
         padding: 24px;
     }
 
-    .cartao:last-child {
-        grid-column: auto;
-    }
 
 }
 
@@ -853,5 +847,41 @@ a:focus-visible {
     .cabecalho .marca::before {
         width: 44px;
         height: 44px;
+    }
+}
+
+/* Três acessos principais e quatro áreas de conteúdo */
+.botoes-apresentacao {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 790px;
+    margin-inline: auto;
+    align-items: stretch;
+}
+.botoes-apresentacao > a {
+    min-width: 0;
+    padding-inline: 12px;
+}
+.botao-materiais {
+    background-color: #00D7FE;
+    color: var(--azul-escuro);
+    box-shadow: 0 6px 22px rgba(0, 215, 254, .13);
+}
+.botao-materiais:hover {
+    background-color: #63E8FF;
+}
+.cartao-link {
+    gap: 5px;
+    font-size: .95em;
+    padding-inline: 12px;
+}
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+    .grade-conteudos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cartao { padding: 28px; }
+}
+@media screen and (max-width: 780px) {
+    .botoes-apresentacao {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 360px;
     }
 }
