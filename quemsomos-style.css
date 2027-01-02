@@ -86,3 +86,12 @@
     .quem-servico .quem-botao, .quem-cta .quem-botao { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .quem-botao { transition: none; } }
+
+/* Alinhamento dos parágrafos institucionais em todas as telas. */
+.quem-secao p:not(.quem-cargo),
+.quem-cta p {
+    text-align: justify;
+    text-align-last: left;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+}

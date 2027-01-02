@@ -587,7 +587,9 @@ a:focus-visible {
 @media screen and (max-width: 850px) {
 
     .sobre-conteudo p {
-        text-align: left;
+        text-align: justify;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
     .cabecalho-conteudo {
@@ -722,7 +724,9 @@ a:focus-visible {
     }
 
     .sobre-conteudo p {
-        text-align: left;
+        text-align: justify;
+        hyphens: auto;
+        -webkit-hyphens: auto;
         font-size: 1em;
     }
 
