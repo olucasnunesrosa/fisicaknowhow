@@ -1,181 +1,88 @@
 /* FÍSICA KNOW HOW — Quem Somos */
-.quem-somos {
-    line-height: 1.7;
-    padding-bottom: clamp(2.75rem, 7vw, 5rem);
-    overflow-wrap: break-word;
-}
-
+.quem-somos { line-height: 1.7; padding-bottom: clamp(3rem, 6vw, 5rem); overflow-wrap: break-word; }
 .quem-hero {
-    padding: clamp(2.75rem, 7vw, 4.5rem) 0 clamp(2rem, 5vw, 3rem);
+    padding: clamp(3rem, 6vw, 5rem) 0;
     background: linear-gradient(135deg, var(--azul-escuro), var(--azul-medio));
     text-align: center;
     border-bottom: 1px solid var(--borda-suave);
 }
-
-.quem-hero h1 {
-    font-size: clamp(2rem, 5vw, 3.25rem);
-    font-weight: 900;
-    line-height: 1.2;
-    margin-bottom: .8rem;
-}
-
-.quem-hero p {
-    max-width: 42rem;
-    margin: 0 auto;
-    color: var(--cinza);
-    font-size: clamp(1rem, 2.5vw, 1.15rem);
-}
-
-.quem-conteudo {
-    max-width: 900px;
-}
-
-.quem-secao {
-    padding: clamp(1.75rem, 4vw, 2.75rem) 0;
-    border-bottom: 1px solid var(--borda-suave);
-}
-
-.quem-secao h2 {
-    font-size: clamp(1.4rem, 3vw, 1.9rem);
-    line-height: 1.3;
-    font-weight: 900;
-    margin-bottom: 1rem;
-    color: var(--branco);
-}
-
-.quem-secao h3 {
-    font-size: 1.15rem;
-    line-height: 1.4;
-    font-weight: 900;
-}
-
-.quem-secao p {
-    color: var(--cinza);
-}
-
-.quem-secao p + p {
-    margin-top: .9rem;
-}
-
-.quem-principios {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-    margin-top: 1.5rem;
-}
-
-.quem-principio {
+.quem-hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); font-weight: 900; line-height: 1.15; margin-bottom: 1rem; }
+.quem-hero h1 span { color: var(--azul-claro); }
+.quem-hero p { max-width: 46rem; margin: 0 auto; color: var(--cinza); font-size: clamp(1rem, 2vw, 1.2rem); }
+.quem-conteudo { max-width: 1100px; }
+.quem-secao { padding: clamp(2.25rem, 5vw, 3.65rem) 0; border-bottom: 1px solid var(--borda-suave); }
+.quem-secao h2, .quem-cta h2 { font-size: clamp(1.55rem, 3vw, 2.15rem); font-weight: 900; line-height: 1.25; color: var(--branco); }
+.quem-secao .linha-destaque { margin: .85rem 0 1.6rem; }
+.quem-secao h3 { font-size: 1.2rem; line-height: 1.35; font-weight: 900; }
+.quem-secao p, .quem-cta p { color: var(--cinza); }
+.quem-secao p + p { margin-top: .9rem; }
+.quem-intro { display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.65fr); gap: clamp(1rem, 4vw, 3rem); align-items: start; }
+.quem-texto { font-size: 1.04rem; line-height: 1.85; }
+.quem-servicos, .quem-principios { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.quem-servico, .quem-principio, .quem-publicos li {
     border: 1px solid var(--borda-cartao);
-    border-top: 3px solid var(--ambar-dourado);
-    border-radius: 10px;
-    background: var(--azul-medio);
-    padding: 1.25rem;
-}
-
-.quem-principio h3 {
-    color: var(--ambar-dourado);
-    margin-bottom: .5rem;
-}
-
-.quem-fundador {
-    display: grid;
-    grid-template-columns: minmax(0, 200px) minmax(0, 1fr);
-    gap: clamp(1.25rem, 4vw, 2rem);
-    align-items: center;
-}
-
-.quem-fundador img {
-    display: block;
-    width: 100%;
-    height: auto;
     border-radius: 12px;
-    border: 2px solid var(--azul-claro);
+    background: var(--azul-medio);
+    padding: clamp(1.1rem, 2vw, 1.65rem);
+    min-width: 0;
 }
-
-.quem-fundador h3 {
-    font-size: 1.4rem;
+.quem-servico { display: flex; flex-direction: column; align-items: flex-start; }
+.quem-servico h3 { margin: 1rem 0 .6rem; }
+.quem-servico p { margin-bottom: 1.4rem; }
+.quem-icone {
+    width: 46px; height: 46px; border-radius: 8px; background: var(--ambar-dourado);
+    color: var(--azul-escuro); display: flex; align-items: center; justify-content: center;
 }
-
-.quem-fundador .quem-cargo {
-    color: var(--azul-claro);
-    font-weight: 700;
-    margin: .25rem 0 .8rem;
-}
-
-.quem-link {
-    display: inline-block;
-    color: var(--ambar-dourado);
-    font-weight: 700;
-    text-underline-offset: .2em;
-    padding: .65rem 0;
-    margin-top: .5rem;
-}
-
-.quem-link:hover {
-    color: var(--ambar-hover);
-}
-
-.quem-cta {
-    border-bottom: 0;
-    text-align: center;
-    padding-bottom: 0;
-}
-
-.quem-cta p {
-    max-width: 42rem;
-    margin-inline: auto;
-}
-
-.quem-botoes {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 1.5rem;
-}
-
+.quem-icone svg { width: 26px; height: 26px; }
+.quem-icone-ciano { background: #00D7FE; }
 .quem-botao {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: .65rem;
-    min-height: 52px;
-    min-width: min(235px, 100%);
-    max-width: 100%;
-    border: 2px solid var(--ambar-dourado);
-    border-radius: 8px;
-    color: var(--ambar-dourado);
-    text-align: center;
-    font-weight: 700;
-    text-decoration: none;
-    padding: .65rem 1.15rem;
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; max-width: 100%; padding: .65rem 1rem;
+    border: 2px solid var(--ambar-dourado); border-radius: 8px;
+    background: var(--ambar-dourado); color: var(--azul-escuro);
+    text-align: center; font-weight: 700; text-decoration: none; line-height: 1.35;
+    transition: background-color .2s, border-color .2s;
 }
-
-.quem-botao-principal,
-.quem-botao:hover {
-    background: var(--ambar-dourado);
-    color: var(--azul-escuro);
+.quem-servico .quem-botao { margin-top: auto; }
+.quem-botao:hover { background: var(--ambar-hover); border-color: var(--ambar-hover); }
+.quem-botao-ciano { background: #00D7FE; border-color: #00D7FE; }
+.quem-botao-ciano:hover { background: #63E8FF; border-color: #63E8FF; }
+.quem-publicos { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 1rem; margin-top: 1.3rem; }
+.quem-publicos li { padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .35rem; }
+.quem-publicos strong { color: var(--branco); line-height: 1.35; font-weight: 700; }
+.quem-publicos span { color: var(--cinza); font-size: .92rem; }
+.quem-principio { border-top: 3px solid var(--azul-claro); }
+.quem-principio h3 { color: var(--azul-claro); margin-bottom: .65rem; }
+.quem-fundador {
+    display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 2.7rem); align-items: center;
+    border: 1px solid var(--borda-cartao); border-radius: 14px; padding: clamp(1.15rem, 3vw, 2rem);
+    background: var(--azul-medio);
 }
-
-.quem-botao-principal:hover {
-    background: var(--ambar-hover);
-    border-color: var(--ambar-hover);
+.quem-fundador img { display: block; width: 100%; height: auto; border-radius: 10px; border: 2px solid var(--azul-claro); }
+.quem-fundador h3 { font-size: clamp(1.4rem, 3vw, 1.8rem); }
+.quem-fundador .quem-cargo { color: var(--azul-claro); font-weight: 700; margin: .25rem 0 1rem; }
+.quem-link { display: block; width: fit-content; max-width: 100%; color: var(--ambar-dourado); font-weight: 700; text-underline-offset: .2em; padding: .55rem 0; margin-top: .25rem; }
+.quem-link:hover { color: var(--ambar-hover); }
+.quem-cta {
+    margin-top: clamp(2rem, 4vw, 3rem); padding: clamp(1.5rem, 4vw, 2.5rem);
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem;
+    border: 1px solid var(--borda-cartao); border-radius: 14px; background: linear-gradient(135deg, var(--fundo-sobre), var(--azul-medio));
 }
-
-@media (max-width: 650px) {
-    .quem-principios,
-    .quem-fundador {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .quem-fundador img {
-        width: min(100%, 200px);
-        margin-inline: auto;
-    }
-
-    .quem-botoes {
-        flex-direction: column;
-        max-width: 360px;
-        margin-inline: auto;
-    }
+.quem-cta p { margin-top: .7rem; max-width: 43rem; }
+@media (max-width: 850px) {
+    .quem-intro { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .quem-publicos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .quem-servicos { gap: .8rem; }
+    .quem-servico { padding: 1rem; }
 }
+@media (max-width: 700px) {
+    .quem-servicos, .quem-principios, .quem-fundador, .quem-cta { grid-template-columns: minmax(0, 1fr); }
+    .quem-fundador img { width: min(100%, 230px); margin-inline: auto; }
+    .quem-cta .quem-botao { justify-self: start; }
+}
+@media (max-width: 420px) {
+    .quem-publicos { grid-template-columns: minmax(0, 1fr); }
+    .quem-servico .quem-botao, .quem-cta .quem-botao { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .quem-botao { transition: none; } }
